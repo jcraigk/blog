@@ -266,6 +266,7 @@ Here are the books I have read or listened to. Audiobooks have been my preferred
 |251|Ursula K. Le Guin                |*The Dispossessed*                                |11/10/25               |
 |252|Andy Weird                       |*Project Hail Mary*                               |3/22/26                |
 |253|qntm                             |*There Is No Antimemetics Division*               |4/13/26                |
+|254|James A. Michener                |*Hawaii*                                          |6/14/26                |
 
 <br>
 ![AI generated art depicting stacks of books](/assets/images/projects/reading-list/books-stairs.jpg){:.image-centered}
