@@ -405,6 +405,7 @@ Here are the books I have read or listened to. Audiobooks have been my preferred
 |126|Nate Silver                 |*The Signal and the Noise*                                              |5/8/26         |
 |127|Andrew Ross Sorkin          |*1929*                                                                  |5/9/26         |
 |128|Robert Macfarlane           |*Underland*                                                             |5/22/26        |
+|129|David Sedaris               |*The Land and Its People*                                               |6/16/26        |
 
 <br>
 ![AI generated art depicting overgrown bookshelves](/assets/images/projects/reading-list/overgrown-shelves.jpg){:.image-centered}
