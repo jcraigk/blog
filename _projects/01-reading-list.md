@@ -406,6 +406,10 @@ Here are the books I have read or listened to. Audiobooks have been my preferred
 |127|Andrew Ross Sorkin          |*1929*                                                                  |5/9/26         |
 |128|Robert Macfarlane           |*Underland*                                                             |5/22/26        |
 |129|David Sedaris               |*The Land and Its People*                                               |6/16/26        |
+|130|Nick Bostrom                |*Superintelligence*                                                     |10/1/26        |
+|131|Jonathan Haidt              |*The Anxious Generation*                                                |10/20/26       |
+|132|Siegel and Hartzell         |*Parenting from the Inside Out*                                         |11/1/26        |
+|133|Anna Lembke                 |*Dopamine Nation*                                                       |12/10/26       |
 
 <br>
 ![AI generated art depicting overgrown bookshelves](/assets/images/projects/reading-list/overgrown-shelves.jpg){:.image-centered}
