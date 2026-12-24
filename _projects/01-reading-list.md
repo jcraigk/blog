@@ -412,6 +412,7 @@ Here are the books I have read or listened to. Audiobooks have been my preferred
 |132|Siegel and Hartzell         |*Parenting from the Inside Out*                                         |11/1/26        |
 |133|Anna Lembke                 |*Dopamine Nation*                                                       |12/10/26       |
 |134|Ray Kurzweil                |*The Singularity Is Nearer*                                             |12/20/26       |
+|135|Tom Neale                   |*An Island to Oneself*                                                  |12/24/26       |
 
 <br>
 ![AI generated art depicting overgrown bookshelves](/assets/images/projects/reading-list/overgrown-shelves.jpg){:.image-centered}
